@@ -1,0 +1,3 @@
+[submodule "cad-env"]
+	path = cad-env
+	url = https://github.com/gusjengis/build123d-env.git

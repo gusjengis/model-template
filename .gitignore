@@ -1,0 +1,6 @@
+.context/
+.direnv/
+.venv/
+__pycache__/
+.ruff_cache/
+result
