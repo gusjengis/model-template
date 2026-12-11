@@ -1,9 +1,11 @@
-"""Model entry point. Dimensions are millimeters.
+from pathlib import Path
 
-Replace None with Box(20, 30, 10) for a first experiment.
-Run `cad watch model.py` to see changes when you save.
-"""
-
-from build123d import Box  # noqa: F401 -- ready for the first experiment
+from build123d import *
 
 model = None
+
+# output boilerplate
+output_dir = Path(__file__).resolve().parent / "outputs"
+output_dir.mkdir(parents=True, exist_ok=True)
+
+# export_stl(model, str(output_dir / "model.stl"))
